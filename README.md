@@ -2,6 +2,8 @@
 
 Workshop code for the live session on 8 November 2026 (To Data & Beyond, Youssef Hosni).
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. The site has the free ebook [Build a Deep-Search Agent with the Claude Agent SDK](https://todatabeyond.com/books/build-a-deep-search-agent-with-claude-agent-sdk) and the video course [Building Production Agents with the Claude Agent SDK](https://todatabeyond.com/courses/building-production-agents-claude-agent-sdk).
+
 The project researches one case all evening: **which professional roles Andrew Ng holds, and which are historical, as of 31 October 2026**. A Python controller plans the research, runs an evidence collector built on the Claude Agent SDK, validates and merges the evidence, assesses what is still missing and decides whether to run another round. The labs add the pieces one at a time.
 
 ## Folders
